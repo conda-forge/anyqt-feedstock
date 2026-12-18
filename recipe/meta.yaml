@@ -1,6 +1,6 @@
 {% set name = "AnyQt" %}
-{% set version = "0.2.2" %}
-{% set sha256 = "ca1cc824bcb517dab8a5d674fab9f94182fb9e3e51216d772b8a66b82efbd2ca" %}
+{% set version = "0.2.3" %}
+{% set sha256 = "e448d57827ed09099e4ecd0f81f2dd0e31004adf54ec74e3702635fc43d562d2" %}
 
 package:
   name: {{ name|lower }}
